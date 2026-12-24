@@ -121,4 +121,4 @@ while (start < buf.length) {
 }
 
 mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, id + ".out"), out.subarray(0, outLen));
+writeFileSync(join(process.env.MAKEFUN_OUTPUT_DIR || "/output", id + ".out"), out.subarray(0, outLen));
