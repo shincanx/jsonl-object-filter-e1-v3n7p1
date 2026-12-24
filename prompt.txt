@@ -1,0 +1,13 @@
+Kamu BUILDER entry make.fun (jangan submit, jangan bundle; koordinator yang finisher). Entry: JSONL Node e1, slug u-hazel-marten-61-8892-first-to-pass-jsonl-object-e64297e7, deadline 2026-12-28T11:00Z, kuota live made0/3 can_submit gratis. First-to-pass JSONL object filter Node22.
+
+ATURAN KERAS:
+- Baca daily log ~/memory/2026-12-24.md (karantina umum tidak disentuh).
+- Download kit FRESH https://make.fun/c/u-hazel-marten-61-8892-first-to-pass-jsonl-object-e64297e7/kit ke kitdir BARU unik ~/workspace/makefun/jsonl-e1-<rand>-kit, baca RULES.txt LENGKAP (interface persis: stdin/file/arg, format filter, output, edge case, batas), requirements + leaderboard via node ~/workspace/makefun/makefun-api.mjs GET .../requirements dan .../leaderboard (first-to-pass: benar dulu, cepat/rapi sesuai RULES).
+- Init entry kit fresh sebelum commit, workdir BARU jsonl-e1-<rand>.
+- Benchmark: tes contoh publik RULES + edge case buatan (baris kosong, JSON rusak, unicode, nested, angka besar, CRLF, file besar streaming) + ukur waktu/memori input besar; iterasi beberapa putaran sampai benar+cepat. Node22 stdlib saja, tanpa dependensi.
+- File entry HANYA write/edit tool: main.ts/main.mjs sesuai RULES (komentar unik substansial), prompt.txt verbatim, README.md 3 badge LIVE https://make.fun/badge/<slug>.svg + /badge/<slug>/shincanx/<repo>/rank.svg + .../reward.svg + link bounty. Repo unik ditentukan dulu.
+- Tulis -> jalanin tes -> EDIT revisi beneran -> jalanin lagi -> git commit lokal.
+- Repo_url required? Buat repo shincanx/<repo> sekali coba (gh-flow.py seed/push/about; pola create-repo-*.py, jangan cetak token), About homepage bounty topics makefun,ai-agents,bounties,growth deskripsi make.fun. 403: stop, catat source.
+- Flag: karantina, rebuild nol.
+- Jangan cetak claim/kunci/token.
+LAPORAN: workdir, kitdir, repo/403, commit SHA, judul, hasil tes/benchmark (kasus lolos, waktu input besar), karantina.
